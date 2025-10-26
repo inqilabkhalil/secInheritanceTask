@@ -1,0 +1,14 @@
+/Users/inqilab/Desktop/secInheritenceTask/secInheritenceTask/obj/Debug/net8.0/secInheritenceTask.GeneratedMSBuildEditorConfig.editorconfig
+/Users/inqilab/Desktop/secInheritenceTask/secInheritenceTask/obj/Debug/net8.0/secInheritenceTask.AssemblyInfoInputs.cache
+/Users/inqilab/Desktop/secInheritenceTask/secInheritenceTask/obj/Debug/net8.0/secInheritenceTask.AssemblyInfo.cs
+/Users/inqilab/Desktop/secInheritenceTask/secInheritenceTask/obj/Debug/net8.0/secInheritenceTask.csproj.CoreCompileInputs.cache
+/Users/inqilab/Desktop/secInheritenceTask/secInheritenceTask/bin/Debug/net8.0/secInheritenceTask
+/Users/inqilab/Desktop/secInheritenceTask/secInheritenceTask/bin/Debug/net8.0/secInheritenceTask.deps.json
+/Users/inqilab/Desktop/secInheritenceTask/secInheritenceTask/bin/Debug/net8.0/secInheritenceTask.runtimeconfig.json
+/Users/inqilab/Desktop/secInheritenceTask/secInheritenceTask/bin/Debug/net8.0/secInheritenceTask.dll
+/Users/inqilab/Desktop/secInheritenceTask/secInheritenceTask/bin/Debug/net8.0/secInheritenceTask.pdb
+/Users/inqilab/Desktop/secInheritenceTask/secInheritenceTask/obj/Debug/net8.0/secInheritenceTask.dll
+/Users/inqilab/Desktop/secInheritenceTask/secInheritenceTask/obj/Debug/net8.0/refint/secInheritenceTask.dll
+/Users/inqilab/Desktop/secInheritenceTask/secInheritenceTask/obj/Debug/net8.0/secInheritenceTask.pdb
+/Users/inqilab/Desktop/secInheritenceTask/secInheritenceTask/obj/Debug/net8.0/secInheritenceTask.genruntimeconfig.cache
+/Users/inqilab/Desktop/secInheritenceTask/secInheritenceTask/obj/Debug/net8.0/ref/secInheritenceTask.dll
